@@ -1,0 +1,6 @@
+Comando: uname -a
+Muestra informacion del sistema operativo.
+Comando: whoami
+Muestra el nombre del usuario que esta utilizando actualmente el sistema
+
+Es importante porque permite identificar el sistema operativo, la version del karnel, la arquitectura y el usuario activo.
